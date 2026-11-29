@@ -110,10 +110,6 @@ Collaborating with [@fenzit](https://github.com/fenzit).
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=avaki314&bg_color=0d1117&color=58c7ff&line=58c7ff&point=90caf9&hide_border=true&hide_title=true&area=true&area_color=10253a" width="100%" alt="Contribution activity">
-
-<br><br>
-
 <img src="https://raw.githubusercontent.com/avaki314/avaki314/output/snake.svg" width="100%" alt="Contribution snake">
 
 </div>
