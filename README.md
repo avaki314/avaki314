@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="./banner.png" width="100%" alt="Banner">
 
@@ -16,7 +15,7 @@
 - Software Engineering student
 - Based in Kazakhstan
 - Interested in Linux, DevOps and automation
-- Enjoy gaming and computers
+- Enjoy gaming, music and computers
 
 <br clear="all">
 <br>
@@ -45,7 +44,15 @@ A desktop application for system monitoring, performance analytics and network d
 <br clear="all">
 <br>
 
-## ０４ — ａｃｔｉｖｉｔｙ
+## ０４ — ｏｎ ｒｅｐｅａｔ
+
+<div align="center">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3136bfjcvgqrsv4espxlxgjgikya&count=3&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=8b949e&meta_color=8b949e&accent_color=58c7ff&logo_color=1db954" alt="Spotify recently played" />
+</div>
+
+<br>
+
+## ０５ — ａｃｔｉｖｉｔｙ
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=avaki314&show_icons=true&hide_border=true&bg_color=00000000&title_color=58c7ff&icon_color=58c7ff&text_color=90caf9" width="400" alt="GitHub stats">
