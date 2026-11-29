@@ -47,7 +47,7 @@ A desktop application for system monitoring, performance analytics and network d
 ## ０４ — ｏｎ ｒｅｐｅａｔ
 
 <div align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3136bfjcvgqrsv4espxlxgjgikya&count=3&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=8b949e&meta_color=8b949e&accent_color=58c7ff&logo_color=1db954" alt="Spotify recently played" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3136bfjcvgqrsv4espxlxgjgikya&count=3&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=8b949e&meta_color=8b949e&accent_color=58c7ff&logo_color=1db954&v=2" alt="Spotify recently played" />
 </div>
 
 <br>
