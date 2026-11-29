@@ -1,16 +1,60 @@
-## Hi there 👋
 
-<!--
-**avaki314/avaki314** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Banner">
 
-Here are some ideas to get you started:
+  <h1>ａｖａｋｉ．</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <sub>software engineering / infrastructure / automation</sub>
+</div>
+
+<br>
+
+## ０１ — ａｂｏｕｔ
+
+<img align="right" src="./about.gif" width="240" alt="Ryo Yamada">
+
+- Software Engineering student
+- Based in Kazakhstan
+- Interested in Linux, DevOps and automation
+- Enjoy gaming and computers
+
+<br clear="all">
+<br>
+
+## ０２ — ｐｒｏｊｅｃｔｓ
+
+**Personal Control Center**
+
+A desktop application for system monitoring, performance analytics and network diagnostics.
+
+`Windows` · `Closed source` · `In development`
+
+<br>
+
+## ０３ — ｔｏｏｌｓ
+
+<img align="left" src="./tools.gif" width="240" alt="Ryo Yamada">
+
+<div align="center">
+  <br>
+  <img src="https://skillicons.dev/icons?i=python,linux,git,postgres,vscode,windows&theme=dark&perline=3" alt="Tools">
+  <br><br>
+  <sub>Currently exploring DevOps & infrastructure.</sub>
+</div>
+
+<br clear="all">
+<br>
+
+## ０４ — ａｃｔｉｖｉｔｙ
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=avaki314&show_icons=true&hide_border=true&bg_color=00000000&title_color=58c7ff&icon_color=58c7ff&text_color=90caf9" width="400" alt="GitHub stats">
+</div>
+
+<br>
+
+---
+
+<div align="center">
+  <sub>───── ♫ ─────</sub>
+</div>
