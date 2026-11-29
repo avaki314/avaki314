@@ -24,6 +24,8 @@
 
 ## ０２ — ｅｄｕｃａｔｉｏｎ
 
+<img align="left" src="./education.gif" width="340" alt="Ryo studying">
+
 ### Digital College
 
 **Software Engineering**
@@ -34,9 +36,12 @@
 - Databases and information systems
 - Collaborative software projects
 
+<br clear="all">
 <br>
 
 ## ０３ — ｐｒｏｊｅｃｔｓ
+
+<img align="right" src="./projects.gif" width="340" alt="Ryo Yamada">
 
 ### [Personal Control Center](https://github.com/avaki314/PCC-Showcase)
 
@@ -48,6 +53,8 @@ My independent desktop application for Windows.
 - Local performance history
 
 `Windows` · `Closed source` · `In development`
+
+<br clear="all">
 
 ### Collaborative projects
 
@@ -108,13 +115,11 @@ Collaborating with [@fenzit](https://github.com/fenzit).
 
 <img src="https://github-readme-stats.vercel.app/api?username=avaki314&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=58c7ff&icon_color=58c7ff&text_color=90caf9&rank_icon=github" width="440" alt="GitHub stats">
 
-<br><br>
+<br>
 
 <img src="https://raw.githubusercontent.com/avaki314/avaki314/output/snake.svg" width="100%" alt="Contribution snake">
 
 </div>
-
-<br>
 
 ---
 
