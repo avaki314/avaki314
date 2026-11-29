@@ -102,8 +102,6 @@ Collaborating with [@fenzit](https://github.com/fenzit).
 
 <br>
 
-
-
 ## ０６ — ａｃｔｉｖｉｔｙ
 
 <div align="center">
@@ -127,4 +125,3 @@ Collaborating with [@fenzit](https://github.com/fenzit).
 <div align="center">
   <sub>───── ♫ ─────</sub>
 </div>
-
