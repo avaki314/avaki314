@@ -22,22 +22,31 @@
 <br clear="all">
 <br>
 
+
 ## ０２ — ｅｄｕｃａｔｉｏｎ
 
-<img align="left" src="./education.gif" width="340" alt="Ryo studying">
+<table>
+  <tr>
+    <td width="42%" valign="middle">
+      <img src="./education.gif" width="340" alt="Ryo studying">
+    </td>
+    <td width="58%" valign="middle">
+      <h3>Digital College</h3>
+      <b>Software Engineering</b>
+      <br><br>
+      <code>Second-year student</code>
+      <br><br>
+      <ul>
+        <li>Software development</li>
+        <li>Databases and information systems</li>
+        <li>Collaborative software projects</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### Digital College
-
-**Software Engineering**
-
-`Second-year student`
-
-- Software development
-- Databases and information systems
-- Collaborative software projects
-
-<br clear="all">
 <br>
+
 
 ## ０３ — ｐｒｏｊｅｃｔｓ
 
