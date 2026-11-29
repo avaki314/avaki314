@@ -10,7 +10,7 @@
 
 ## ０１ — ａｂｏｕｔ
 
-<img align="right" src="./about.gif" width="240" alt="Ryo Yamada">
+<img align="right" src="./about.gif" width="340" alt="Ryo Yamada">
 
 - Software Engineering student
 - Based in Kazakhstan
@@ -32,7 +32,7 @@ A desktop application for system monitoring, performance analytics and network d
 
 ## ０３ — ｔｏｏｌｓ
 
-<img align="left" src="./tools.gif" width="240" alt="Ryo Yamada">
+<img align="left" src="./tools.gif" width="340" alt="Ryo Yamada">
 
 <div align="center">
   <br>
@@ -47,7 +47,9 @@ A desktop application for system monitoring, performance analytics and network d
 ## ０４ — ｏｎ ｒｅｐｅａｔ
 
 <div align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3136bfjcvgqrsv4espxlxgjgikya&count=3&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=8b949e&meta_color=8b949e&accent_color=58c7ff&logo_color=1db954&v=2" alt="Spotify recently played" />
+  <img src="./music.gif" width="440" alt="Ryo Yamada playing bass">
+  <br><br>
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3136bfjcvgqrsv4espxlxgjgikya&count=3&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=8b949e&meta_color=8b949e&accent_color=58c7ff&logo_color=1db954&v=2" width="440" alt="Spotify recently played" />
 </div>
 
 <br>
@@ -55,7 +57,11 @@ A desktop application for system monitoring, performance analytics and network d
 ## ０５ — ａｃｔｉｖｉｔｙ
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=avaki314&show_icons=true&hide_border=true&bg_color=00000000&title_color=58c7ff&icon_color=58c7ff&text_color=90caf9" width="400" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=avaki314&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=58c7ff&icon_color=58c7ff&text_color=90caf9&rank_icon=github" width="440" alt="GitHub stats">
+
+  <br><br>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avaki314&bg_color=0d1117&color=58c7ff&line=58c7ff&point=90caf9&hide_border=true&hide_title=true&area=true&area_color=10253a" width="100%" alt="Contribution activity">
 </div>
 
 <br>
